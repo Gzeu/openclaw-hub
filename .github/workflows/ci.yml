@@ -12,7 +12,7 @@ jobs:
     env:
       NEXT_PUBLIC_CONVEX_URL: "https://placeholder.local"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: 20
