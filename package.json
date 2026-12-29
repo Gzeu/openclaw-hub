@@ -11,7 +11,7 @@
     "export": "next build && next export"
   },
   "dependencies": {
-    "@e2b/code-interpreter": "^1.0.0",
+    "@e2b/code-interpreter": "^2.9.1",
     "@multiversx/sdk-core": "^13.5.0",
     "@multiversx/sdk-dapp": "^4.0.0",
     "@multiversx/sdk-native-auth-client": "^2.0.1",
