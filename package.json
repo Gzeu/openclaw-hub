@@ -28,7 +28,7 @@
     "convex": "^1.32.0",
     "ethers": "^6.16.0",
     "gray-matter": "^4.0.3",
-    "jose": "^5.2.0",
+    "jose": "^6.3.1",
     "js-yaml": "^4.1.1",
     "jsonwebtoken": "^9.0.3",
     "lucide-react": "^0.462.0",
