@@ -15,7 +15,7 @@
     "@multiversx/sdk-core": "^13.5.0",
     "@multiversx/sdk-dapp": "^4.0.0",
     "@multiversx/sdk-native-auth-client": "^2.0.1",
-    "@multiversx/sdk-native-auth-server": "^2.1.0",
+    "@multiversx/sdk-native-auth-server": "^3.0.0",
     "@multiversx/sdk-network-providers": "^2.1.0",
     "@multiversx/sdk-wallet": "^4.0.0",
     "@multiversx/sdk-wallet-connect-provider": "^6.1.2",
