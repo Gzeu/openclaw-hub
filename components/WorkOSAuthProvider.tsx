@@ -1,7 +1,7 @@
 'use client'
 
-import React from 'react'
+import React, { ReactNode } from 'react'
 
-export default function WorkOSAuthProvider({ children }: { children: React.ReactNode }) {
+export default function WorkOSAuthProvider({ children }: { children: ReactNode }) {
   return <>{children}</>
 }
